@@ -1,0 +1,28 @@
+1. Setup GITHUB project for SQL Migration
+use "npx supabase init"
+ 
+ 
+ 
+Steps we followed: 
+2. Installed Supabase CLI locally 
+>npx supabase@latest --version
+3. Logged in to supabase 
+>npx supabase@latest login
+ 
+4. Linked the project
+> npx supabase link --project-ref rjfglkdisnaqtkftults
+ 
+5. Generate script in /migration folder in the local project
+> npx supabase db pull  
+ 
+ 
+6. Updates supabase database from the /migration folder script (script file name should start with utc timestamp.) 
+> npx supabase db push
+ 
+7. If u want to create new script file then use "npx supabase migration new". It will create new empty .sql file. then u can paste your new script in this file and then use "npx supabase db push" which will push changes to db   
+8. if you get migration repair "Skipping migration .sql... (file name must match pattern "<timestamp>_name.sql")
+Remote migration versions not found in local migrations directory." error then use this command "npx supabase migration repair --status reverted 20250808120320" plz replace 20250808120320 with ur error timestamp.
+
+
+
+O8I3goxpm4urxc46
