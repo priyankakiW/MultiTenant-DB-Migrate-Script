@@ -23,6 +23,3 @@ Steps we followed:
 8. if you get migration repair "Skipping migration .sql... (file name must match pattern "<timestamp>_name.sql")
 Remote migration versions not found in local migrations directory." error then use this command "npx supabase migration repair --status reverted 20250808120320" plz replace 20250808120320 with ur error timestamp.
 
-
-
-O8I3goxpm4urxc46
